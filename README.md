@@ -16,7 +16,7 @@ As AI takes on more of the coding, I think engineering judgment will matter even
 
 - **Working with multiple agents.** I’m experimenting with having one agent question the requirements, another build the feature, and a third review it independently.
 - **Developer tools.** I’m turning the tasks I repeat in Codex into small tools and reusable skills.
-- **Field notes.** I’m writing about experiments with AI, including the ones that changed my mind.
+- **[Field notes](https://github.com/sandking/ai-in-practice).** I’m writing about experiments with AI, including the ones that changed my mind.
 
 ### Open source · [fastmcp-java](https://github.com/sandking/fastmcp-java)
 

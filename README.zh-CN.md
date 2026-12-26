@@ -16,7 +16,7 @@
 
 - **和多个 Agent 一起开发。** 我在尝试让一个 Agent 追问需求，一个动手实现，再让第三个独立评审。
 - **给自己做工具。** 我在把日常使用 Codex 时反复做的事，整理成小工具和可复用的 Skill。
-- **写 AI 实践笔记。** 记下我做过的实验，尤其是那些让我改变主意的尝试。
+- **[写 AI 实践笔记](https://github.com/sandking/ai-in-practice)。** 记下我做过的实验，尤其是那些让我改变主意的尝试。
 
 ### 开源作品 · [fastmcp-java](https://github.com/sandking/fastmcp-java)
 
